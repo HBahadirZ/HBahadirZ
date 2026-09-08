@@ -14,13 +14,3 @@ Driven by the intersection of biomedical computing, AI integration, and systems-
 * **AI & APIs:** Claude API, OpenAI API, Gemini API, REST APIs, GraphQL, WebSockets, OpenAPI, Webhooks
 * **Cloud & Infrastructure:** AWS, Azure, Docker, Kubernetes, Terraform
 * **Tools:** Git, Linux, GitHub Actions
-
----
-
-### **Selected Technical Work**
-
-**PhysioNet ECG Rhythm Classification:** Designed a 1D Residual CNN pipeline for cardiac rhythm classification, utilizing 5-fold stratified cross-validation for high-fidelity reproducibility.
-
-**ADAPT (Annotator Disagreement Assessment):** Built a deep learning regression pipeline using ResNet backbones and Grad-CAM explainability to predict segmentation agreement in medical imaging.
-
-**Biomedical & Automation Research:** Extensive experience in AF classification, ultrasound lesion segmentation, and specialized automation tools.
