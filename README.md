@@ -1,3 +1,5 @@
+### Hi, I am Bahadir.
+
 **Software Engineer**
 
 Driven by the intersection of biomedical computing, AI integration, and systems-level optimization, I am a Computer Engineering student at Simon Fraser University. My work bridges the gap between complex data analysis and intuitive software application, leveraging both academic research and industry experience to build scalable, intelligent systems.
