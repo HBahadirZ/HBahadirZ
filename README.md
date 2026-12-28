@@ -2,8 +2,7 @@
 
 Driven by the intersection of biomedical computing, AI integration, and systems-level optimization, I am a Computer Engineering student at Simon Fraser University. My work bridges the gap between complex data analysis and intuitive software application, leveraging both academic research and industry experience to build scalable, intelligent systems.
 
-<details>
-<summary><h1><picture><img src="images/icon-games.svg" width="34" height="34" align="top" alt=""></picture> Game development</h1></summary>
+<h2><img src="images/icon-games.svg" width="26" height="26" align="top" alt=""> Game development</h2>
 
 I make games as BeeZ Games. Find them on [beezgames.ca](https://beezgames.ca/) and [itch.io](https://beez-games.itch.io/).
 
@@ -65,10 +64,7 @@ I make games as BeeZ Games. Find them on [beezgames.ca](https://beezgames.ca/) a
 </tr>
 </table>
 
-</details>
-
-<details>
-<summary><h1><picture><img src="images/icon-health.svg" width="34" height="34" align="top" alt=""></picture> Machine learning for health</h1></summary>
+<h3><img src="images/icon-health.svg" width="26" height="26" align="top" alt=""> Machine learning for health</h3>
 
 <table>
 <tr>
@@ -101,10 +97,7 @@ I make games as BeeZ Games. Find them on [beezgames.ca](https://beezgames.ca/) a
 </tr>
 </table>
 
-</details>
-
-<details>
-<summary><h1><picture><img src="images/icon-systems.svg" width="34" height="34" align="top" alt=""></picture> Backend and systems</h1></summary>
+<h3><img src="images/icon-systems.svg" width="26" height="26" align="top" alt=""> Backend and systems</h3>
 
 <table>
 <tr>
@@ -129,10 +122,7 @@ I make games as BeeZ Games. Find them on [beezgames.ca](https://beezgames.ca/) a
 </tr>
 </table>
 
-</details>
-
-<details>
-<summary><h1><picture><img src="images/icon-apps.svg" width="34" height="34" align="top" alt=""></picture> Web and mobile apps</h1></summary>
+<h3><img src="images/icon-apps.svg" width="26" height="26" align="top" alt=""> Web and mobile apps</h3>
 
 <table>
 <tr>
@@ -197,10 +187,7 @@ I make games as BeeZ Games. Find them on [beezgames.ca](https://beezgames.ca/) a
 </tr>
 </table>
 
-</details>
-
-<details>
-<summary><h1><picture><img src="images/icon-text.svg" width="34" height="34" align="top" alt=""></picture> Text analysis</h1></summary>
+<h3><img src="images/icon-text.svg" width="26" height="26" align="top" alt=""> Text analysis</h3>
 
 <table>
 <tr>
@@ -219,10 +206,7 @@ I make games as BeeZ Games. Find them on [beezgames.ca](https://beezgames.ca/) a
 </tr>
 </table>
 
-</details>
-
-<details>
-<summary><h1><picture><img src="images/icon-video.svg" width="34" height="34" align="top" alt=""></picture> Videos drawn with code</h1></summary>
+<h3><img src="images/icon-video.svg" width="26" height="26" align="top" alt=""> Videos drawn with code</h3>
 
 <table>
 <tr>
@@ -241,10 +225,7 @@ I make games as BeeZ Games. Find them on [beezgames.ca](https://beezgames.ca/) a
 </tr>
 </table>
 
-</details>
-
-<details>
-<summary><h1><picture><img src="images/icon-arduino.svg" width="34" height="34" align="top" alt=""></picture> Arduino</h1></summary>
+<h3><img src="images/icon-arduino.svg" width="26" height="26" align="top" alt=""> Arduino</h3>
 
 <table>
 <tr>
@@ -263,9 +244,7 @@ I make games as BeeZ Games. Find them on [beezgames.ca](https://beezgames.ca/) a
 </tr>
 </table>
 
-</details>
-
-<h1><picture><img src="images/icon-tools.svg" width="34" height="34" align="top" alt=""></picture> Technical proficiency</h1>
+<h2><img src="images/icon-tools.svg" width="26" height="26" align="top" alt=""> Technical proficiency</h2>
 
 <table>
 <tr><td><b>Languages</b></td><td><code>Python</code> <code>TypeScript</code> <code>JavaScript</code> <code>Dart</code> <code>C++</code> <code>Java</code> <code>Kotlin</code> <code>Go</code> <code>SQL</code> <code>R</code> <code>C#</code></td></tr>
